@@ -1,2 +1,11 @@
-﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+﻿using aoc2025.solutions;
+
+namespace aoc2025;
+
+public static class Program
+{
+  public static void Main()
+  {
+    Day1.Solve();
+  }
+}
