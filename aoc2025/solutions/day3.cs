@@ -8,7 +8,6 @@ public class Day3
     long sum = 0;
     foreach (string bank in input)
     {
-      // 12
       int num1 = 0;
       int index1 = 0;
       for (int i = 0; i < bank.Length - 11; i++)

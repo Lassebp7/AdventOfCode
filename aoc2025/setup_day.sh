@@ -48,12 +48,18 @@ namespace aoc2025.solutions;
 
 public class Day${DAY_NUMBER}
 {
-    public static void Solve()
+    public static void Part1()
     {
         string input = InputLoader.LoadInput(${DAY_NUMBER});
-        // string[] lines = input.Split('\n', StringSplitOptions.RemoveEmptyEntries);
-        
+        // string[] input = InputLoader.LoadInputLines(${DAY_NUMBER});
     }
+
+    public static void Part2()
+    {
+        string input = InputLoader.LoadInput(${DAY_NUMBER});
+        // string[] input = InputLoader.LoadInputLines(${DAY_NUMBER});
+    }
+
 }
 EOF
     echo "Created solution file: ${SOLUTION_FILE}"
