@@ -6,7 +6,7 @@ public static class Program
 {
   public static void Main()
   {
-    int count = Day4.Part2();
+    long count = Day5.Part2();
     System.Console.WriteLine(count);
   }
 }
