@@ -8,24 +8,27 @@
     "net9.0": []
   },
   "packageFolders": {
-    "/home/lassebp7/.nuget/packages/": {}
+    "C:\\Users\\lasse\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/lassebp7/code/AdventOfCode/aoc2025/aoc2025.csproj",
+      "projectUniqueName": "C:\\Users\\lasse\\Code\\AdventOfCode\\aoc2025\\aoc2025.csproj",
       "projectName": "aoc2025",
-      "projectPath": "/home/lassebp7/code/AdventOfCode/aoc2025/aoc2025.csproj",
-      "packagesPath": "/home/lassebp7/.nuget/packages/",
-      "outputPath": "/home/lassebp7/code/AdventOfCode/aoc2025/obj/",
+      "projectPath": "C:\\Users\\lasse\\Code\\AdventOfCode\\aoc2025\\aoc2025.csproj",
+      "packagesPath": "C:\\Users\\lasse\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\lasse\\Code\\AdventOfCode\\aoc2025\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/lassebp7/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\lasse\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -44,7 +47,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "9.0.200"
     },
     "frameworks": {
       "net9.0": {
@@ -65,7 +68,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/home/lassebp7/.local/share/mise/installs/dotnet/9.0.301/sdk/9.0.301/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
