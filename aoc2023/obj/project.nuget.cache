@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "kM9zLJae/5k=",
+  "dgSpecHash": "09tofYA4syY=",
   "success": true,
-  "projectFilePath": "C:\\Users\\lasse\\Code\\AdventOfCode\\aoc2023\\aoc2023.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "/home/lassebp7/code/random/AdventOfCode/aoc2023/aoc2023.csproj",
+  "expectedPackageFiles": [
+    "/home/lassebp7/.nuget/packages/microsoft.netcore.app.ref/9.0.14/microsoft.netcore.app.ref.9.0.14.nupkg.sha512",
+    "/home/lassebp7/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.14/microsoft.aspnetcore.app.ref.9.0.14.nupkg.sha512",
+    "/home/lassebp7/.nuget/packages/microsoft.netcore.app.host.linux-x64/9.0.14/microsoft.netcore.app.host.linux-x64.9.0.14.nupkg.sha512"
+  ],
   "logs": []
 }
