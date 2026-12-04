@@ -7,7 +7,7 @@
       "type": "process",
       "args": [
         "build",
-        "${workspaceFolder}/aoc2025/aoc2025.csproj",
+        "${workspaceFolder}/aoc2026/aoc2026.csproj",
         "/property:GenerateFullPaths=true",
         "/consoleloggerparameters:NoSummary;ForceNoAlign"
       ],
@@ -19,7 +19,7 @@
       "type": "process",
       "args": [
         "publish",
-        "${workspaceFolder}/aoc2025/aoc2025.csproj",
+        "${workspaceFolder}/aoc2026/aoc2026.csproj",
         "/property:GenerateFullPaths=true",
         "/consoleloggerparameters:NoSummary;ForceNoAlign"
       ],
@@ -33,7 +33,7 @@
         "watch",
         "run",
         "--project",
-        "${workspaceFolder}/aoc2025/aoc2025.csproj"
+        "${workspaceFolder}/aoc2026/aoc2026.csproj"
       ],
       "problemMatcher": "$msCompile"
     }
